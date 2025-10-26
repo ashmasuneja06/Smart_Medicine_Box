@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "smart-medicine-box-62143",
+  "private_key_id": "01f02e59f6209b9d52ac2e38dc968974dae99f37",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC/qIpFA1tLGLiO\nIjDGldgW52im3XPTYx3oXHmEoTcFPttOw1Psveomto6xmoUcayQ6H/6HUIOwxeKT\nWnm+Y6SANUE/scQEUMEi0vgsLLwY3/VPPaapbyC0k7dcMsd+vtcAwh3K9kZQANuz\n2cSH5OvAcwKW25RRX3/I4rqDnJLbAd5wgPIC2i0Enqh4YkvKuvOfjH1WuiO/yhn3\ngg8GawUcQb18MDYXMZSZTjLvlqajRRdYuwHaDwWqRcv9xzUMS0Ax/ZuH+/uNMFry\nBNgrLB6gSwtuNLo3wUi8PCh/LVJBkdOMcLFZnQ0CsJLTnZB8mNuDQFeQ42o77W8D\nBKJpC+W9AgMBAAECggEACDZVNf4d+ikIQwQMiBaeGhcjnEWWnUsDM+eYey1UPlvy\nSWm9tBulusk6P1QLzZfhE/UdTFhP5QujOOVyaRnIaYglCfD/FIdB5OqnLYj9YBx8\nKXKbeRzOb2Zf8wOnzPkptpOnjQ2Ot2yRMJ+zyw955l0w0g/jek9UmjuhOpspwL5v\n9G6KB1yo9/Gd9pI/QwyvwSN9LUY8vum20lRrpNrLEg8r3NRYNEoOO6mSQt3AjHA9\nU4mtwbltDt9yZiBosqFXXmeBB80kVwBNGskCgHyyDtDz5OdRyDetcXPeoJmC3MSl\n/7OrO27qJ/dLr4P9LVwEvJG0g17d8/rqANV/meVdSQKBgQDxRbllKKkLgrbfE+Lc\ny/UpxJtdRo6b2O/X0P0ZB4KyUd4BwQLgc6vdI2MRCE4tGV3JKeMgKSa0pKfikfvn\nWIufqvN4X4y4yPmOCISKDcKEr8xTdGB3aT+IRXHo4ePNIvd6awoHQQjduZs1MBGg\nBM3El2RdcvLkT9THmMVkl04nJQKBgQDLW4QR+lUg4x5eumU4m4clM/tLCB+kL2UR\nyfd1sw5rEAQn4xsd9lkH7Jgod+TkKf8Q1Qrg+aJv2nuF5o3HoR7OXWFnm3wwRSNN\n/cnLARVxx+0oSv/oGuHsaTue833/PAwzSwweNwg+3fZCv84UMxMrCHZmZyCPN3NE\nZMpvdnZsuQKBgEzm9W3Z5O/HTTSTaRcJZ25VvVOgvqnMHr6CXXnR3AWsdH/Innse\nQ2Rr+BKgvBJB6JPK5xsEItMnPF/KOimGHpLY8Vun0PnBDVIJQv2h3yNdyVm8WVcW\nU+rCf8lD3tEu2QTLA1pGj2Xk2CS+2o9PmKqVuqbSkbrV+zNXbWtfksiFAoGABVV+\nLlaJmxY5+rQa6ZQyxEgLxFkPM2hG12ObyQuMSkSeR0mOsYd/qFSNXSpf55guZ4uf\nAG2r1BFAAjAc8eqI+1K5tlT+uelmVqpce6WooVZkIxVshvMFkATmmnG6kVJK46GJ\nTNWWssdxqSiMyDzauNs898ymrvr+XAHkyW2rB4kCgYEAjrNhmeERR+xmsVXpe0Pk\nXkTDQGia6UJq6z5qrvMxgWGfKAjMlhi6Gvb8BeDU91L8ns1xofyYx9YPw2Bk+2yL\nziUxOoT7qhpp2KGswReJ5h12fqZInIgxzVwE+WOFUbUmq8Hn88QtcVIH7G1i6SEX\nTpjgU7pWpm792NOxNQcd6MI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@smart-medicine-box-62143.iam.gserviceaccount.com",
+  "client_id": "111828669557107231931",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40smart-medicine-box-62143.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
